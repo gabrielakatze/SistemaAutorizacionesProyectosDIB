@@ -1,0 +1,146 @@
+﻿/* Wrapping element */
+/* Set some basic padding to keep content from hitting the edges */
+.body-content {
+    margin-top: 15px;
+    padding-left: 15px;
+    padding-right: 15px;
+    
+}
+
+body {
+    background-color: #009458;
+}
+/* Set widths on the form inputs since otherwise they're 100% wide */
+input,
+select,
+textarea {
+    /*max-width: 280px;*/
+}
+
+/* Responsive: Portrait tablets and up */
+@media screen and (min-width: 768px) {
+    .body-content {
+        padding: 0;
+        
+    }
+
+    .cajalogin {
+        width: 25%;
+        height: 45%;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        /* From https://css.glass*/
+        /*background: rgba(0, 0, 0, 0.1);*/
+        background-color: white;
+        border-radius: 16px;
+        box-shadow: 0 5px 25px rgb(233, 224, 21);
+        /* backdrop-filter: blur(25px);
+        -webkit-backdrop-filter: blur(25px);*/
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        margin-top: -80px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .panelSolicitud {
+        width: 94%;
+        height: 90%;
+        position: absolute;
+        top:20%;
+        left:3%;
+        background-color: white;
+    }
+
+    .PanelAdministrador {
+        top: 0%;
+        left: 0%;
+        width: 100%;
+        height: 100%;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+    }
+
+    .boton-derecha {
+        float: right; /* Mueve el botón hacia la derecha */
+        margin: 10px; /* Opcional: agrega un poco de espacio alrededor */
+    }
+
+    /* Cards que se utilizan en el panel de control*/
+    .card-custom {
+        width: 200px;
+        height: 250px;
+        margin: 10px;
+        display: inline-block;
+        text-align: center;
+    }
+
+    .card-body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+    }
+
+    .card-title {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .centrar {
+        text-align: center; /* Para centrar el contenido dentro del botón */
+        margin: 0 auto; /* Para centrar horizontalmente el botón en su contenedor */
+        padding: 10px 20px; /* Ajusta el espaciado interno del botón según tus necesidades */
+    }
+    .centrado {
+        display: block;
+        margin: 0 auto;
+        padding: 10px 20px; /* Ajusta el espaciado interno del botón según tus necesidades */
+    }
+
+    /*Modal que se utiliza para mostrar el pdfViewer*/
+    .modal-panel {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0,0,0,0.6);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 9999;
+    }
+
+    .modal-content {
+        background-color: white;
+        padding: 10px;
+        border-radius: 8px;
+        width: 90%;
+        max-width: 900px;
+        box-shadow: 0 0 10px black;
+        position: relative;
+    }
+
+    .close-button {
+        position: absolute;
+        top: 10px;
+        right: 20px;
+        cursor: pointer;
+        font-size: 24px;
+        color: #333;
+    }
+    .pdf-viewer {
+        width: 95%;
+        height: 500px;
+        border: none;
+        height: 100%;
+    }
+    
+}
